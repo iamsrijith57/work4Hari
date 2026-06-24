@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Work4Hari | High-Impact Digital Marketing Agency</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "primary-fixed": "#aaf1d4",
+                "on-surface": "#0b1c30",
+                "surface-variant": "#d3e4fe",
+                "outline": "#6f7974",
+                "primary": "#004331",
+                "on-secondary-container": "#465c7f",
+                "secondary-fixed-dim": "#b1c7f0",
+                "on-secondary": "#ffffff",
+                "on-primary-fixed-variant": "#00513d",
+                "primary-container": "#0d5c46",
+                "on-tertiary-fixed": "#171d1c",
+                "on-secondary-fixed-variant": "#314769",
+                "inverse-on-surface": "#eaf1ff",
+                "error": "#ba1a1a",
+                "error-container": "#ffdad6",
+                "surface": "#f8f9ff",
+                "on-background": "#0b1c30",
+                "secondary-fixed": "#d5e3ff",
+                "outline-variant": "#bfc9c2",
+                "on-error-container": "#93000a",
+                "tertiary": "#353b3a",
+                "surface-container-highest": "#d3e4fe",
+                "on-primary-container": "#8cd2b6",
+                "on-primary": "#ffffff",
+                "tertiary-container": "#4c5251",
+                "on-error": "#ffffff",
+                "on-secondary-fixed": "#001c3b",
+                "tertiary-fixed-dim": "#c2c8c6",
+                "surface-bright": "#f8f9ff",
+                "secondary-container": "#bfd5fe",
+                "secondary": "#495f82",
+                "primary-fixed-dim": "#8ed5b9",
+                "background": "#f8f9ff",
+                "surface-tint": "#226a53",
+                "surface-dim": "#cbdbf5",
+                "on-tertiary-container": "#bfc5c3",
+                "inverse-surface": "#213145",
+                "on-tertiary-fixed-variant": "#424847",
+                "surface-container-low": "#eff4ff",
+                "on-tertiary": "#ffffff",
+                "inverse-primary": "#8ed5b9",
+                "surface-container": "#e5eeff",
+                "surface-container-high": "#dce9ff",
+                "on-surface-variant": "#3f4944",
+                "on-primary-fixed": "#002117",
+                "tertiary-fixed": "#dee4e2",
+                "surface-container-lowest": "#ffffff"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "gutter": "24px",
+                "margin-desktop": "64px",
+                "base": "8px",
+                "container-max": "1280px",
+                "margin-mobile": "20px",
+                "stack-lg": "32px",
+                "stack-md": "16px",
+                "stack-sm": "8px",
+                "section-gap": "120px",
+                "margin-x": "32px"
+        },
+        "fontFamily": {
+                "body-md": [
+                        "Inter"
+                ],
+                "headline-lg-mobile": [
+                        "Manrope"
+                ],
+                "body-sm": [
+                        "Inter"
+                ],
+                "label-md": [
+                        "JetBrains Mono"
+                ],
+                "headline-lg": [
+                        "Manrope"
+                ],
+                "display-lg": [
+                        "Manrope"
+                ]
+        },
+        "fontSize": {
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-lg-mobile": [
+                        "24px",
+                        {
+                                "lineHeight": "32px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-sm": [
+                        "14px",
+                        {
+                                "lineHeight": "20px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "label-md": [
+                        "12px",
+                        {
+                                "lineHeight": "16px",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "500"
+                        }
+                ],
+                "headline-lg": [
+                        "32px",
+                        {
+                                "lineHeight": "40px",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "display-lg": [
+                        "48px",
+                        {
+                                "lineHeight": "56px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 12px 32px rgba(11, 37, 69, 0.08);
+        }
+        .navy-card {
+            background: #001026;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-x py-stack-md max-w-container-max mx-auto bg-surface-glass backdrop-blur-xl border-b border-white/20 shadow-sm">
+<div class="font-headline-lg text-headline-lg-mobile font-bold text-primary">Work4Hari</div>
+<div class="hidden md:flex gap-stack-lg items-center">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#services">Services</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#our-work">Our Work</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#about">About</a>
+</div>
+<button class="bg-primary text-white px-6 py-3 rounded-lg font-label-md hover:bg-secondary-container hover:text-on-secondary-container transition-all scale-100 active:scale-95">
+            Start Your Growth Journey
+        </button>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-screen flex items-center pt-32 pb-section-gap px-margin-x overflow-hidden">
+<div class="max-w-container-max mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<div class="lg:col-span-7 flex flex-col items-start gap-stack-lg">
+<div class="inline-flex items-center gap-2 px-4 py-2 bg-secondary/10 text-secondary rounded-full font-label-md border border-secondary/20">
+<span class="material-symbols-outlined text-[18px]">trending_up</span>
+                    Data-Driven Growth Strategies
+                </div>
+<h1 class="font-display-lg text-headline-lg md:text-display-lg text-primary leading-tight">
+                    Grow Your Business With Marketing That <span class="text-secondary">Actually Delivers Results</span>
+</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl text-lg">
+                    Stop wasting your budget on agency fluff. We partner with you to engineer measurable growth through precise digital execution and strategic brand positioning.
+                </p>
+<div class="flex flex-wrap gap-stack-md mt-4">
+<button class="bg-secondary-container text-on-secondary-container px-8 py-4 rounded-lg font-label-md text-lg hover:bg-secondary hover:text-white transition-all shadow-lg hover:shadow-secondary/20 flex items-center gap-2">
+                        Start Your Growth Journey
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="border-2 border-primary text-primary px-8 py-4 rounded-lg font-label-md text-lg hover:bg-primary hover:text-white transition-all">
+                        View Our Work
+                    </button>
+</div>
+<!-- Hero Metrics -->
+<div class="grid grid-cols-3 gap-stack-lg mt-12 w-full max-w-2xl">
+<div class="flex flex-col">
+<span class="font-display-lg text-display-lg text-primary">3.5+</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Years Experience</span>
+</div>
+<div class="flex flex-col">
+<span class="font-display-lg text-display-lg text-primary">15+</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Projects Done</span>
+</div>
+<div class="flex flex-col">
+<span class="font-display-lg text-display-lg text-primary">99%</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Satisfaction</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 relative hidden lg:block">
+<div class="relative w-full aspect-square rounded-[40px] overflow-hidden shadow-2xl">
+<img class="w-full h-full object-cover" data-alt="A clean, professional dashboard illustration showing data analytics, performance metrics, and growth charts, aligning with a premium agency aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_8k7du3Jd_qvQRTdkkrrF1v5B1yYY29SNqubDJl8RioGSrH9JDxSYoKulmAGxeh2kPaH9Ja6umN89buO7BVdLhlWEiCd4p1Dgy2MW1SCqvVFl2rcCPySCRBjzzI6spqo2gwqQ0mUgiMaTVLB1spf3PurI4UwTxXJ56-rxVH_uxs4_Zz8XEnMsYVd4Ca-8YCMfC5V9hJm4cGF1nV-HF9MJkwOLtIEKoOY3EeTkbgr4mPO0dWTnUrtN7nTciNf60i9JuM9WNciqDpd5"/>
+</div>
+<!-- Floating Glass Card -->
+<div class="absolute -bottom-10 -left-10 glass-card p-6 rounded-2xl flex items-center gap-4 max-w-xs animate-bounce-slow">
+<div class="w-12 h-12 bg-primary-fixed/50 text-primary rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">trending_up</span>
+</div>
+<div>
+<div class="font-bold text-primary">+215% ROI</div>
+<div class="text-sm text-on-surface-variant">Average client growth</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- About Section -->
+<section class="py-section-gap px-margin-x bg-surface-container-low" id="about">
+<div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-section-gap items-center">
+<div class="reveal">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-stack-lg leading-tight">
+                    More Than a Marketer.<br/>
+<span class="text-secondary">Your Growth Partner.</span>
+</h2>
+<div class="space-y-stack-md text-on-surface-variant font-body-md text-lg">
+<p>I'm Hariharan, the founder of Work4Hari. My approach isn't about checking boxes; it's about solving complex business problems with creative and technical solutions.</p>
+<p>We combine market psychology with advanced data analytics to ensure every dollar you spend is an investment in your company's future. From local startups to established medical centers, we've refined a process that delivers consistent, scalable success.</p>
+</div>
+<div class="mt-stack-lg grid grid-cols-2 gap-stack-md">
+<div class="p-stack-md glass-card rounded-xl">
+<div class="font-bold text-primary text-xl mb-1">Founder Led</div>
+<p class="text-sm">Direct collaboration with Hariharan on every major strategy.</p>
+</div>
+<div class="p-stack-md glass-card rounded-xl">
+<div class="font-bold text-primary text-xl mb-1">ROI Focused</div>
+<p class="text-sm">We don't track likes; we track conversions and revenue.</p>
+</div>
+</div>
+</div>
+<div class="reveal delay-200">
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-4 pt-12">
+<img class="w-full h-64 object-cover rounded-2xl shadow-lg" data-alt="A detailed aerial shot of a modern, organized workspace featuring high-end technology, a clean wooden desk, and minimalist decor. The scene is bright and airy with natural sunlight, capturing a productive professional atmosphere focused on precision and digital marketing excellence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6W7NAJtehW3Gd6xc8miSmvjr-ZLBopTObYw2gv9kju9MFhs_M1qWlyjdk772QLHwkcggRpPvLd0KlAHCW0vhquqKS3hX9ROWgyTG3Airh2QzfNXfDRLyMaQHPsSjAhQ8t25_KFlLXHwmDdmBmjR8DWwUnq0mcmktqFLO4oJqiBJrd62jtoNGSHArWsyXapS5pBAPRzIchFBYxMBHQ3ULo9uomc6hMF08gtk4cWRNczjx08QiebEKDHvYsCoQX6SmmkXpf2Fy7R6mc"/>
+<div class="p-8 bg-primary rounded-2xl text-white">
+<span class="font-display-lg text-4xl block mb-2">150+</span>
+<p class="font-label-md opacity-80 uppercase tracking-widest">Leads Generated Weekly</p>
+</div>
+</div>
+<div class="space-y-4">
+<div class="p-8 bg-secondary-container text-on-secondary-container rounded-2xl">
+<span class="font-display-lg text-4xl block mb-2">3.5Y</span>
+<p class="font-label-md opacity-80 uppercase tracking-widest">Market Experience</p>
+</div>
+<img class="w-full h-80 object-cover rounded-2xl shadow-lg" data-alt="A close-up high-resolution shot of a smartphone and tablet displaying colorful, dynamic growth charts and marketing analytics data. The devices are set on a pristine white marble surface with soft, elegant studio lighting. The aesthetic is clean, professional, and results-oriented." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHxE28YExuQEdkSbwxB5FDpwRgaLEcOynxQUG9KftrutwMURkrMJ9cCRmDZWe2mUqYjMn5K8-ArJDG7W280kSAQ0apWIujeY1OG_hJFq56EO19Ru09JTg7R1GFSC107gcn_LgjCHD47HntxZnx0955xThC2_eullyvzcj7ijyGuD0t97OxuSUVZKUrzyVMh4iASF1IAFPoWrIw0Vx3tXI0oCGeD4ZwJRkFws7Kz0L1syCztxJj3oTQAI110Eh16E0CifK0kEmro712"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Bento Grid -->
+<section class="py-section-gap px-margin-x" id="services">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-section-gap">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-stack-md">Precision Growth Services</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto font-body-md text-lg">End-to-end solutions designed to capture attention and convert it into long-term loyalty.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Service Card 1 -->
+<div class="reveal glass-card p-stack-lg rounded-[24px] flex flex-col justify-between hover:-translate-y-2 transition-all group">
+<div>
+<div class="w-14 h-14 bg-primary text-white rounded-xl flex items-center justify-center mb-stack-lg group-hover:bg-secondary-container group-hover:text-on-secondary-container transition-colors">
+<span class="material-symbols-outlined text-[32px]">desktop_windows</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg-mobile text-primary mb-stack-sm">Website Development</h3>
+<p class="text-on-surface-variant">High-performance, mobile-first websites optimized for speed and conversion.</p>
+</div>
+<ul class="mt-stack-lg space-y-2 text-sm font-label-md text-primary/70">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px] text-primary-container">check_circle</span>Custom UI/UX</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px] text-primary-container">check_circle</span>E-commerce Solutions</li>
+</ul>
+</div>
+<!-- Service Card 2 -->
+<div class="reveal delay-100 glass-card p-stack-lg rounded-[24px] flex flex-col justify-between hover:-translate-y-2 transition-all group">
+<div>
+<div class="w-14 h-14 bg-primary text-white rounded-xl flex items-center justify-center mb-stack-lg group-hover:bg-secondary-container group-hover:text-on-secondary-container transition-colors">
+<span class="material-symbols-outlined text-[32px]">search</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg-mobile text-primary mb-stack-sm">SEO Mastery</h3>
+<p class="text-on-surface-variant">Dominating search results to ensure your target audience finds you first.</p>
+</div>
+<ul class="mt-stack-lg space-y-2 text-sm font-label-md text-primary/70">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px] text-primary-container">check_circle</span>On-Page Optimization</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px] text-primary-container">check_circle</span>Authority Link Building</li>
+</ul>
+</div>
+<!-- Service Card 3 -->
+<div class="reveal delay-200 glass-card p-stack-lg rounded-[24px] flex flex-col justify-between hover:-translate-y-2 transition-all group">
+<div>
+<div class="w-14 h-14 bg-primary text-white rounded-xl flex items-center justify-center mb-stack-lg group-hover:bg-secondary-container group-hover:text-on-secondary-container transition-colors">
+<span class="material-symbols-outlined text-[32px]">ads_click</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg-mobile text-primary mb-stack-sm">Paid Advertising</h3>
+<p class="text-on-surface-variant">Meta and Google Ads campaigns that prioritize low CPL and high ROAS.</p>
+</div>
+<ul class="mt-stack-lg space-y-2 text-sm font-label-md text-primary/70">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px] text-primary-container">check_circle</span>Retargeting Funnels</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px] text-primary-container">check_circle</span>Dynamic Creative</li>
+</ul>
+</div>
+<!-- Service Card 4 -->
+<div class="reveal glass-card p-stack-lg rounded-[24px] flex flex-col justify-between hover:-translate-y-2 transition-all group">
+<div>
+<div class="w-14 h-14 bg-primary text-white rounded-xl flex items-center justify-center mb-stack-lg group-hover:bg-secondary-container group-hover:text-on-secondary-container transition-colors">
+<span class="material-symbols-outlined text-[32px]">share</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg-mobile text-primary mb-stack-sm">Social Media</h3>
+<p class="text-on-surface-variant">Strategic content that builds community and drives organic engagement.</p>
+</div>
+</div>
+<!-- Service Card 5 -->
+<div class="reveal delay-100 glass-card p-stack-lg rounded-[24px] flex flex-col justify-between hover:-translate-y-2 transition-all group">
+<div>
+<div class="w-14 h-14 bg-primary text-white rounded-xl flex items-center justify-center mb-stack-lg group-hover:bg-secondary-container group-hover:text-on-secondary-container transition-colors">
+<span class="material-symbols-outlined text-[32px]">dentistry</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg-mobile text-primary mb-stack-sm">Brand Identity</h3>
+<p class="text-on-surface-variant">Crafting visual and verbal identities that resonate and stick in minds.</p>
+</div>
+</div>
+<!-- Service Card 6 -->
+<div class="reveal delay-200 glass-card p-stack-lg rounded-[24px] flex flex-col justify-between hover:-translate-y-2 transition-all group">
+<div>
+<div class="w-14 h-14 bg-primary text-white rounded-xl flex items-center justify-center mb-stack-lg group-hover:bg-secondary-container group-hover:text-on-secondary-container transition-colors">
+<span class="material-symbols-outlined text-[32px]">rocket_launch</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg-mobile text-primary mb-stack-sm">Growth Strategy</h3>
+<p class="text-on-surface-variant">Full-funnel blueprints tailored to your specific scaling goals.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- How We Work -->
+<section class="py-section-gap px-margin-x bg-surface-container-low overflow-hidden" id="process">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-section-gap">
+<div class="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 text-primary rounded-full font-label-md border border-primary/20 mb-4 uppercase tracking-widest text-xs">
+        My Marketing Process
+      </div>
+<h2 class="font-display-lg text-headline-lg md:text-display-lg text-primary mb-stack-md leading-tight">
+        A Proven Roadmap to Growth
+      </h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto font-body-md text-lg">
+        Four stops. No shortcuts. It's the same route I take every client on, from the very first conversation to the next phase of growth.
+      </p>
+</div>
+<div class="relative">
+<!-- Desktop Curved Path (SVG) -->
+<div class="hidden lg:block absolute top-1/2 left-0 w-full -translate-y-1/2 pointer-events-none">
+<svg class="opacity-20" fill="none" height="200" viewbox="0 0 1200 200" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 100C150 100 150 20 300 20C450 20 450 180 600 180C750 180 750 20 900 20C1050 20 1050 100 1200 100" stroke="#004331" stroke-dasharray="12 12" stroke-width="4"></path>
+</svg>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter relative z-10">
+<!-- Step 1 -->
+<div class="reveal flex flex-col items-center lg:items-start text-center lg:text-left">
+<div class="w-12 h-12 rounded-full bg-secondary text-white flex items-center justify-center font-display-lg text-xl mb-6 shadow-lg relative">
+            01
+            <div class="absolute -bottom-2 left-1/2 -translate-x-1/2 w-1 h-8 bg-secondary/20 lg:hidden"></div>
+</div>
+<h3 class="font-headline-lg text-2xl text-primary mb-2">Discover</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+            Understand the business, the customer, and where the gaps are.
+          </p>
+</div>
+<!-- Step 2 -->
+<div class="reveal delay-100 flex flex-col items-center lg:items-start text-center lg:text-left lg:mt-[-40px]">
+<div class="w-12 h-12 rounded-full bg-secondary text-white flex items-center justify-center font-display-lg text-xl mb-6 shadow-lg relative">
+            02
+            <div class="absolute -bottom-2 left-1/2 -translate-x-1/2 w-1 h-8 bg-secondary/20 lg:hidden"></div>
+</div>
+<h3 class="font-headline-lg text-2xl text-primary mb-2">Map the Route</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+            Build the strategy and the roadmap to close those gaps.
+          </p>
+</div>
+<!-- Step 3 -->
+<div class="reveal delay-200 flex flex-col items-center lg:items-start text-center lg:text-left lg:mt-[40px]">
+<div class="w-12 h-12 rounded-full bg-secondary text-white flex items-center justify-center font-display-lg text-xl mb-6 shadow-lg relative">
+            03
+            <div class="absolute -bottom-2 left-1/2 -translate-x-1/2 w-1 h-8 bg-secondary/20 lg:hidden"></div>
+</div>
+<h3 class="font-headline-lg text-2xl text-primary mb-2">Drive</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+            Execute, optimise, and analyse — in public, in real time.
+          </p>
+</div>
+<!-- Step 4 -->
+<div class="reveal delay-300 flex flex-col items-center lg:items-start text-center lg:text-left">
+<div class="w-12 h-12 rounded-full bg-secondary text-white flex items-center justify-center font-display-lg text-xl mb-6 shadow-lg">
+            04
+          </div>
+<h3 class="font-headline-lg text-2xl text-primary mb-2">Arrive &amp; Beyond</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+            Report, scale, and keep improving past the first win.
+          </p>
+</div>
+</div>
+</div>
+</div>
+</section><section class="py-section-gap px-margin-x bg-primary text-white relative overflow-hidden">
+<div class="max-w-container-max mx-auto relative z-10">
+<h2 class="font-headline-lg text-headline-lg mb-stack-lg text-center">How We Scale Your Business</h2>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter mt-16">
+<!-- Step 1 -->
+<div class="reveal flex flex-col items-center text-center">
+<div class="w-20 h-20 rounded-full border-2 border-secondary-container flex items-center justify-center text-secondary-container font-display-lg text-3xl mb-stack-md">01</div>
+<h4 class="font-headline-lg text-2xl mb-stack-sm">Discover</h4>
+<p class="text-on-primary">In-depth audit of your current presence and competitor landscape.</p>
+</div>
+<!-- Step 2 -->
+<div class="reveal delay-100 flex flex-col items-center text-center">
+<div class="w-20 h-20 rounded-full border-2 border-secondary-container flex items-center justify-center text-secondary-container font-display-lg text-3xl mb-stack-md">02</div>
+<h4 class="font-headline-lg text-2xl mb-stack-sm">Strategy</h4>
+<p class="text-on-primary">Custom blueprint mapped to your KPIs and budget.</p>
+</div>
+<!-- Step 3 -->
+<div class="reveal delay-200 flex flex-col items-center text-center">
+<div class="w-20 h-20 rounded-full border-2 border-secondary-container flex items-center justify-center text-secondary-container font-display-lg text-3xl mb-stack-md">03</div>
+<h4 class="font-headline-lg text-2xl mb-stack-sm">Execute</h4>
+<p class="text-on-primary">Agile implementation of campaigns and web assets.</p>
+</div>
+<!-- Step 4 -->
+<div class="reveal delay-300 flex flex-col items-center text-center">
+<div class="w-20 h-20 rounded-full border-2 border-secondary-container flex items-center justify-center text-secondary-container font-display-lg text-3xl mb-stack-md">04</div>
+<h4 class="font-headline-lg text-2xl mb-stack-sm">Scale</h4>
+<p class="text-on-primary">Continuous optimization based on real-time growth data.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Case Studies Section -->
+<section class="py-section-gap px-margin-x" id="our-work">
+<div class="max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-section-gap">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary">Our Work</h2>
+<p class="text-on-surface-variant font-body-md text-lg">Real data. Real growth. No vanity metrics.</p>
+</div>
+<button class="hidden md:block border-b-2 border-primary pb-1 font-label-md hover:text-secondary hover:border-secondary transition-all">View All Work</button>
+</div>
+<div class="space-y-gutter">
+<!-- Case Study 1 -->
+<div class="reveal glass-card rounded-[32px] overflow-hidden flex flex-col lg:flex-row items-stretch">
+<div class="lg:w-1/2 min-h-[300px]">
+<img class="w-full h-full object-cover" data-alt="A clinical, modern image of a medical center's bright reception area with warm lighting and a friendly professional atmosphere. The focus is on a high-end medical brand logo. The style is clean, premium, and trustworthy, with a balanced light-mode palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBB8-Hjv30FJI3p3ZteaYNuqp3LYxe3zhXYlPUfZMseZy3Q-kL0HzPsESALZ7ZuZ1F44QuHnFH-Rsthtv8zYLOzX1sNhI4dWUn9550ImGfYh2Y338StbPFYLXwJ96IP-wVJtDgjp43ojU-SOkN-Uv5GcF2LRMFab5tDOBJjpWYq3sFPZlAUYB6uebdx-_u6iuprWNwF3eJTzV7X6yptYH0RyWfC8C30jueFuV_ymNoHMb9oRKI79I0d1G-yFe7aUNTEQCCg8QGLfq9k"/>
+</div>
+<div class="lg:w-1/2 p-stack-lg flex flex-col justify-center">
+<span class="text-secondary font-label-md uppercase tracking-wider mb-2">Medical &amp; Healthcare</span>
+<h3 class="font-headline-lg text-headline-lg text-primary mb-4">Akshaya Medical Centre</h3>
+<div class="grid grid-cols-2 gap-stack-md mb-stack-lg">
+<div class="p-4 bg-surface-container rounded-xl">
+<div class="text-sm text-on-surface-variant font-label-md">Before</div>
+<div class="font-bold text-primary">Inconsistent Leads</div>
+</div>
+<div class="p-4 bg-primary-fixed/20 rounded-xl">
+<div class="text-sm text-primary font-label-md">Results</div>
+<div class="font-bold text-primary">300% Booking Increase</div>
+</div>
+</div>
+<p class="text-on-surface-variant mb-stack-lg">We revamped their patient acquisition funnel and optimized their local SEO, resulting in a consistent flow of high-intent medical inquiries.</p>
+<button class="flex items-center gap-2 font-label-md text-primary hover:text-secondary transition-colors">
+                            Read Full Breakdown <span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Case Study 2 -->
+<div class="reveal glass-card rounded-[32px] overflow-hidden flex flex-col lg:flex-row-reverse items-stretch">
+<div class="lg:w-1/2 min-h-[300px]">
+<img class="w-full h-full object-cover" data-alt="A moody, high-end restaurant interior shot featuring an elegant dining table with exquisite food presentation under warm spotlighting. The background shows a modern, stylish restaurant lounge. The aesthetic is luxurious, warm, and inviting, perfect for a high-end dining brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB90Apq_dYsyPIXH8aBMNDu7kphEgbTTnUizzCSsxlOwmHRmA_4Lu-FXvPF17yjZVz2DyeASp4t69eatV0m-ViPniPKfxuHe_QJChkYyBnTtVBAIkNM1SZndf5wxUMQj39ghyWyHFevqS-h1Fm3xKY1V8MzaqpwJ2QVJsNZJaDTYo01RocnYq2McF8DQJBnD7LS6Dfo4KX-IUh8lK6uzo7ddili74Bgt89PDQ4r9ToPvN6DZZYqWlyQQ3YYNYZSVonMFJoQgUb7C5xf"/>
+</div>
+<div class="lg:w-1/2 p-stack-lg flex flex-col justify-center">
+<span class="text-secondary font-label-md uppercase tracking-wider mb-2">Hospitality</span>
+<h3 class="font-headline-lg text-headline-lg text-primary mb-4">Ayoham Dining</h3>
+<div class="grid grid-cols-2 gap-stack-md mb-stack-lg">
+<div class="p-4 bg-surface-container rounded-xl">
+<div class="text-sm text-on-surface-variant font-label-md">Before</div>
+<div class="font-bold text-primary">Low Weekend Footfall</div>
+</div>
+<div class="p-4 bg-primary-fixed/20 rounded-xl">
+<div class="text-sm text-primary font-label-md">Results</div>
+<div class="font-bold text-primary">Sold Out Tables Weekly</div>
+</div>
+</div>
+<p class="text-on-surface-variant mb-stack-lg">Through hyper-local targeting and high-quality creative social media storytelling, we turned Ayoham into a local dining destination.</p>
+<button class="flex items-center gap-2 font-label-md text-primary hover:text-secondary transition-colors">
+                            Read Full Breakdown <span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us Grid -->
+<section class="py-section-gap px-margin-x bg-surface-container">
+<div class="max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg text-primary text-center mb-section-gap">Why Market Leaders Choose Us</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<div class="reveal p-stack-lg bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4">speed</span>
+<h4 class="font-bold text-xl mb-2">Fast Delivery</h4>
+<p class="text-sm text-on-surface-variant">We move as fast as the market, ensuring your campaigns go live without delays.</p>
+</div>
+<div class="reveal delay-100 p-stack-lg bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4">bar_chart_4_bars</span>
+<h4 class="font-bold text-xl mb-2">Monthly Reports</h4>
+<p class="text-sm text-on-surface-variant">Transparent data tracking every click, call, and conversion.</p>
+</div>
+<div class="reveal delay-200 p-stack-lg bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4">group_add</span>
+<h4 class="font-bold text-xl mb-2">Lead Gen Focus</h4>
+<p class="text-sm text-on-surface-variant">Our primary focus is always your bottom line: more quality leads.</p>
+</div>
+<div class="reveal delay-300 p-stack-lg bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4">support_agent</span>
+<h4 class="font-bold text-xl mb-2">24/7 Support</h4>
+<p class="text-sm text-on-surface-variant">Direct access to our growth specialists whenever you need clarity.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Client Promise -->
+<section class="py-section-gap px-margin-x">
+<div class="max-w-container-max mx-auto glass-card rounded-[40px] p-12 lg:p-20 relative overflow-hidden">
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-secondary/5 rounded-full blur-3xl"></div>
+<div class="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-stack-lg items-center">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-stack-md">The Work4Hari Promise</h2>
+<p class="font-body-md text-lg text-on-surface-variant mb-stack-lg">We don't just sign clients; we enter partnerships. When you work with us, you aren't just getting a service; you're getting a commitment to excellence.</p>
+<div class="space-y-4">
+<div class="flex gap-4 items-start">
+<div class="mt-1 w-6 h-6 bg-primary-container rounded-full flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-white text-[16px]">check</span>
+</div>
+<div>
+<h5 class="font-bold text-primary">Weekly Check-ins</h5>
+<p class="text-sm text-on-surface-variant">Strategic alignment meetings to review performance and pivot where needed.</p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<div class="mt-1 w-6 h-6 bg-primary-container rounded-full flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-white text-[16px]">check</span>
+</div>
+<div>
+<h5 class="font-bold text-primary">24/7 WhatsApp Support</h5>
+<p class="text-sm text-on-surface-variant">Crisis or a question? We're just a message away, at any hour.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="aspect-video rounded-2xl overflow-hidden shadow-xl">
+<img class="w-full h-full object-cover" data-alt="A clean, minimalist high-tech dashboard interface showing positive upward green trends on growth charts, sleek icons for social media and advertising metrics. The screen is clear and modern, positioned in a high-end agency environment. The lighting is crisp and professional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCd_fkt-gwVjGjiwjNFEY4XYsE1U-MqQKD_fMOAvnIN-wJSDuYNmuMbYX-UzVYGlyk50HDnYZINTwLTE6-dhk98JM23f2f2efdb1Csv7eDy1ubwnQb_ofC0cw1rotEOYt9iAWgjwjwDml7I1btxxRFeXXyuFck8PayyiueH0sonTYhLSo5ax91_tkDGvhhOy533H65e8eQa8benJ3ntPABHOg5ALE-mrBMIgKqPvVO3hQjFzLirIi9chSGuPpJxVQMPEodIql1bgltw"/>
+</div>
+<div class="absolute -bottom-6 -right-6 bg-primary p-6 rounded-2xl text-white shadow-2xl">
+<div class="text-sm opacity-70 uppercase tracking-widest mb-1">Status</div>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 bg-primary-fixed rounded-full animate-pulse"></span>
+<span class="font-bold">Active Scaling</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Lead Form Section -->
+<section class="py-section-gap px-margin-x bg-primary relative" id="contact">
+<div class="max-w-container-max mx-auto flex flex-col lg:flex-row gap-section-gap">
+<div class="lg:w-1/2 text-white">
+<h2 class="font-headline-lg text-headline-lg mb-stack-md text-white">Let's Grow Your Business Together</h2>
+<p class="text-on-primary font-body-md text-lg mb-stack-lg">Ready to see what data-driven marketing can do for your revenue? Fill out the form and we'll reach out for a 15-minute strategy call.</p>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<div class="text-sm opacity-60">Email Us</div>
+<div class="font-bold">hariharan.growthpartner@gmail.com</div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<div class="text-sm opacity-60">Call Us</div>
+<div class="font-bold">+91 93442 60752</div>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:w-1/2">
+<form id="contactForm" class="bg-white p-10 rounded-[32px] shadow-2xl space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div>
+<label class="block text-sm font-label-md text-on-surface-variant mb-2">Full Name</label>
+<input id="nameInput" class="w-full px-4 py-3 bg-surface-container rounded-lg border-transparent focus:border-primary focus:bg-white focus:ring-0 transition-all text-on-surface" placeholder="Your Name" type="text" required/>
+</div>
+<div>
+<label class="block text-sm font-label-md text-on-surface-variant mb-2">Email Address</label>
+<input id="emailInput" class="w-full px-4 py-3 bg-surface-container rounded-lg border-transparent focus:border-primary focus:bg-white focus:ring-0 transition-all text-on-surface" placeholder="your@email.com" type="email" required/>
+</div>
+<div>
+<label class="block text-sm font-label-md text-on-surface-variant mb-2">Phone Number</label>
+<input id="phoneInput" class="w-full px-4 py-3 bg-surface-container rounded-lg border-transparent focus:border-primary focus:bg-white focus:ring-0 transition-all text-on-surface" placeholder="+91 00000 00000" type="tel" required/>
+</div>
+</div>
+<div id="formStatus" class="hidden p-4 rounded-lg text-center text-sm font-medium"></div>
+<button type="submit" class="w-full bg-secondary-container text-on-secondary-container py-4 rounded-lg font-bold text-lg hover:bg-secondary hover:text-white transition-all flex items-center justify-center gap-2">
+                        Get My Free Strategy Call
+                        <span class="material-symbols-outlined">bolt</span>
+</button>
+</form>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="py-section-gap px-margin-x">
+<div class="max-w-3xl mx-auto">
+<h2 class="font-headline-lg text-headline-lg text-primary text-center mb-stack-lg">Frequently Asked Questions</h2>
+<div class="space-y-4">
+<details class="group glass-card rounded-2xl p-6 cursor-pointer open:bg-white transition-all">
+<summary class="flex justify-between items-center font-bold text-primary list-none">
+                        How long until I see results?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<p class="mt-4 text-on-surface-variant leading-relaxed">Most clients see measurable lead volume increases within the first 30-45 days. High-impact SEO and brand growth typically take 3-6 months for market dominance.</p>
+</details>
+<details class="group glass-card rounded-2xl p-6 cursor-pointer open:bg-white transition-all">
+<summary class="flex justify-between items-center font-bold text-primary list-none">
+                        Do you offer custom pricing?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<p class="mt-4 text-on-surface-variant leading-relaxed">Yes, every business is unique. We build tailored packages based on your specific growth goals, industry competitiveness, and required resources.</p>
+</details>
+<details class="group glass-card rounded-2xl p-6 cursor-pointer open:bg-white transition-all">
+<summary class="flex justify-between items-center font-bold text-primary list-none">
+                        Will I work directly with Hariharan?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<p class="mt-4 text-on-surface-variant leading-relaxed">Absolutely. As a boutique growth agency, Hariharan oversees all strategic direction and campaign engineering for every client.</p>
+</details>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-section-gap px-margin-x flex flex-col md:flex-row justify-between items-start gap-stack-lg max-w-container-max mx-auto bg-primary dark:bg-primary text-white">
+<div class="flex flex-col gap-4">
+<div class="font-headline-lg text-headline-lg-mobile font-bold text-white">Work4Hari</div>
+<p class="max-w-xs text-white/80">Precision engineering for your business growth. We turn traffic into revenue through data-backed marketing.</p>
+<div class="flex gap-4 mt-4">
+<a class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary-container hover:text-on-secondary-container transition-colors" href="#"><span class="material-symbols-outlined text-[20px]">public</span></a>
+<a class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary-container hover:text-on-secondary-container transition-colors" href="#"><span class="material-symbols-outlined text-[20px]">alternate_email</span></a>
+<a class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary-container hover:text-on-secondary-container transition-colors" href="#"><span class="material-symbols-outlined text-[20px]">thumb_up</span></a>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-16">
+<div class="flex flex-col gap-4">
+<h5 class="font-bold text-secondary-container uppercase tracking-widest text-xs">Quick Links</h5>
+<a class="text-white/80 hover:text-secondary-fixed transition-all" href="#services">Services</a>
+<a class="text-white/80 hover:text-secondary-fixed transition-all" href="#our-work">Our Work</a>
+<a class="text-white/80 hover:text-secondary-fixed transition-all" href="#about">About</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="font-bold text-secondary-container uppercase tracking-widest text-xs">Legal</h5>
+<a class="text-white/80 hover:text-secondary-fixed transition-all" href="#">Privacy Policy</a>
+<a class="text-white/80 hover:text-secondary-fixed transition-all" href="#">Contact</a>
+</div>
+</div>
+<div class="w-full pt-12 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-white/60">
+<div>© 2024 Work4Hari. All rights reserved.</div>
+<div>Handcrafted by Hariharan</div>
+</div>
+</footer>
+<script>
+        // Reveal animation on scroll
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 150;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        // Initial check
+        reveal();
+    </script>
+
+    <script>
+        // Google Apps Script URL
+        const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbx78tXkEPE5p0fxZysIoA3RvU3vyv4JzvI1Gl-X2iMw2v238B8eh_XVPbEPI5cQvNZ_7A/exec';
+
+        // Form submission handler
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('nameInput').value.trim();
+            const email = document.getElementById('emailInput').value.trim();
+            const phone = document.getElementById('phoneInput').value.trim();
+            const statusDiv = document.getElementById('formStatus');
+
+            // Validation
+            if (!name || !email || !phone) {
+                statusDiv.className = 'block p-4 rounded-lg bg-error-container text-on-error-container text-center text-sm font-medium';
+                statusDiv.textContent = 'Please fill in all fields';
+                return;
+            }
+
+            // Show loading state
+            statusDiv.className = 'block p-4 rounded-lg bg-secondary-container text-on-secondary-container text-center text-sm font-medium';
+            statusDiv.textContent = 'Submitting...';
+
+            // Build URL with parameters
+            const url = SCRIPT_URL + '?' + new URLSearchParams({
+                name: name,
+                email: email,
+                phone: phone
+            }).toString();
+
+            // Send request using fetch with GET and no-cors mode
+            fetch(url, {
+                method: 'GET',
+                mode: 'no-cors'
+            })
+            .then(() => {
+                // Success - response is opaque, so we can't check it
+                statusDiv.className = 'block p-4 rounded-lg bg-primary-container text-white text-center text-sm font-medium';
+                statusDiv.textContent = '✓ Thank you! We\'ll reach out soon.';
+                document.getElementById('contactForm').reset();
+                
+                // Clear message after 5 seconds
+                setTimeout(() => {
+                    statusDiv.className = 'hidden';
+                }, 5000);
+            })
+            .catch(() => {
+                // Error
+                statusDiv.className = 'block p-4 rounded-lg bg-error-container text-on-error-container text-center text-sm font-medium';
+                statusDiv.textContent = 'Error submitting form. Please try again.';
+            });
+        });
+    </script>
+</body></html>
